@@ -940,16 +940,18 @@ class OpenIMSDK
         ['baseCallback *', 'str', 'str', 'str']
       );
     }
+    // 单条消息已读：在非 enterprise 模式下也需要支持
+    this.libOpenIMSDK.mark_messages_as_read_by_msg_id = this.lib.func(
+      '__stdcall',
+      'mark_messages_as_read_by_msg_id',
+      'void',
+      ['baseCallback *', 'str', 'str', 'str']
+    );
+
     if (this.enterprise) {
       this.libOpenIMSDK.send_group_message_read_receipt = this.lib.func(
         '__stdcall',
         'send_group_message_read_receipt',
-        'void',
-        ['baseCallback *', 'str', 'str', 'str']
-      );
-      this.libOpenIMSDK.mark_messages_as_read_by_msg_id = this.lib.func(
-        '__stdcall',
-        'mark_messages_as_read_by_msg_id',
         'void',
         ['baseCallback *', 'str', 'str', 'str']
       );
