@@ -1419,6 +1419,7 @@ class OpenIMSDK
   insertSingleMessageToLocalStorage!: MessageModuleApi['insertSingleMessageToLocalStorage'];
   setMessageLocalEx!: MessageModuleApi['setMessageLocalEx'];
   sendGroupMessageReadReceipt!: MessageModuleApi['sendGroupMessageReadReceipt'];
+  markMessagesAsReadByMsgID!: MessageModuleApi['markMessagesAsReadByMsgID'];
   getGroupMessageReaderList!: MessageModuleApi['getGroupMessageReaderList'];
 
   // implements signaling api
