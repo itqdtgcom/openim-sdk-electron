@@ -123,3 +123,6 @@ lib/
 .DS_Store
 .AppleDouble
 .LSOverride
+
+# internal release repo
+release/
