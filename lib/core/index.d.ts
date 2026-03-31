@@ -62,6 +62,7 @@ declare class OpenIMSDK extends Emitter implements UserModuleApi, FriendModuleAp
     setFriendsEx: (params: SetFriendExParams, opid?: string | undefined) => Promise<BaseResponse<void>>;
     getFriendApplicationListAsApplicant: FriendModuleApi['getFriendApplicationListAsApplicant'];
     getFriendApplicationListAsRecipient: FriendModuleApi['getFriendApplicationListAsRecipient'];
+    getFriendApplicationUnhandledCount: FriendModuleApi['getFriendApplicationUnhandledCount'];
     getFriendList: FriendModuleApi['getFriendList'];
     getFriendListPage: FriendModuleApi['getFriendListPage'];
     getSpecifiedFriendsInfo: FriendModuleApi['getSpecifiedFriendsInfo'];
@@ -80,6 +81,7 @@ declare class OpenIMSDK extends Emitter implements UserModuleApi, FriendModuleAp
     setGroupInfo: GroupModuleApi['setGroupInfo'];
     getGroupApplicationListAsRecipient: GroupModuleApi['getGroupApplicationListAsRecipient'];
     getGroupApplicationListAsApplicant: GroupModuleApi['getGroupApplicationListAsApplicant'];
+    getGroupApplicationUnhandledCount: GroupModuleApi['getGroupApplicationUnhandledCount'];
     acceptGroupApplication: GroupModuleApi['acceptGroupApplication'];
     refuseGroupApplication: GroupModuleApi['refuseGroupApplication'];
     getGroupMemberList: GroupModuleApi['getGroupMemberList'];
@@ -157,8 +159,8 @@ declare class OpenIMSDK extends Emitter implements UserModuleApi, FriendModuleAp
     insertSingleMessageToLocalStorage: MessageModuleApi['insertSingleMessageToLocalStorage'];
     setMessageLocalEx: MessageModuleApi['setMessageLocalEx'];
     sendGroupMessageReadReceipt: MessageModuleApi['sendGroupMessageReadReceipt'];
-    getGroupMessageReaderList: MessageModuleApi['getGroupMessageReaderList'];
     markMessagesAsReadByMsgID: MessageModuleApi['markMessagesAsReadByMsgID'];
+    getGroupMessageReaderList: MessageModuleApi['getGroupMessageReaderList'];
     signalingInviteInGroup: SignalingModuleApi['signalingInviteInGroup'];
     signalingInvite: SignalingModuleApi['signalingInvite'];
     signalingAccept: SignalingModuleApi['signalingAccept'];

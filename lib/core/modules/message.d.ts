@@ -2,7 +2,7 @@ import OpenIMSDK from '..';
 import { BaseResponse } from '../../types/entity';
 import { MessageItem, CardElem, AdvancedGetMessageResult } from '@openim/wasm-client-sdk/lib/types/entity';
 import { AtMsgParams, LocationMsgParams, CustomMsgParams, QuoteMsgParams, MergerMsgParams, FaceMessageParams, SendMsgParams, TypingUpdateParams, SearchLocalParams, GetAdvancedHistoryMsgParams, FindMessageParams, InsertGroupMsgParams, InsertSingleMsgParams, SetMessageLocalExParams, AccessMessageParams, ImageMsgParamsByURL, VideoMsgParamsByURL, FileMsgParamsByURL, SoundMsgParamsByURL, SendGroupReadReceiptParams, GetGroupMessageReaderParams, FetchSurroundingParams } from '@openim/wasm-client-sdk/lib/types/params';
-import { VideoMsgByPathParams, SoundMsgByPathParams, FileMsgByPathParams, MarkMessagesAsReadByMsgIDParams } from '../../types/params';
+import { VideoMsgByPathParams, SoundMsgByPathParams, FileMsgByPathParams } from '../../types/params';
 export declare function setupMessageModule(openIMSDK: OpenIMSDK): {
     createTextMessage: (content: string, opid?: string) => Promise<BaseResponse<MessageItem>>;
     createTextAtMessage: (params: AtMsgParams, opid?: string) => Promise<BaseResponse<MessageItem>>;
@@ -44,8 +44,8 @@ export declare function setupMessageModule(openIMSDK: OpenIMSDK): {
     insertSingleMessageToLocalStorage: (params: InsertSingleMsgParams, opid?: string) => Promise<BaseResponse<void>>;
     setMessageLocalEx: (params: SetMessageLocalExParams, opid?: string) => Promise<BaseResponse<void>>;
     sendGroupMessageReadReceipt: (params: SendGroupReadReceiptParams, opid?: string) => Promise<BaseResponse<void>>;
+    markMessagesAsReadByMsgID: (params: SendGroupReadReceiptParams, opid?: string) => Promise<BaseResponse<void>>;
     getGroupMessageReaderList: (params: GetGroupMessageReaderParams, opid?: string) => Promise<BaseResponse<string[]>>;
-    markMessagesAsReadByMsgID: (params: MarkMessagesAsReadByMsgIDParams, opid?: string) => Promise<BaseResponse<void>>;
 };
 export interface MessageModuleApi {
     createTextMessage: (content: string, opid?: string) => Promise<BaseResponse<MessageItem>>;
@@ -88,6 +88,6 @@ export interface MessageModuleApi {
     insertSingleMessageToLocalStorage: (params: InsertSingleMsgParams, opid?: string) => Promise<BaseResponse<void>>;
     setMessageLocalEx: (params: SetMessageLocalExParams, opid?: string) => Promise<BaseResponse<void>>;
     sendGroupMessageReadReceipt: (params: SendGroupReadReceiptParams, opid?: string) => Promise<BaseResponse<void>>;
+    markMessagesAsReadByMsgID: (params: SendGroupReadReceiptParams, opid?: string) => Promise<BaseResponse<void>>;
     getGroupMessageReaderList: (params: GetGroupMessageReaderParams, opid?: string) => Promise<BaseResponse<string[]>>;
-    markMessagesAsReadByMsgID: (params: MarkMessagesAsReadByMsgIDParams, opid?: string) => Promise<BaseResponse<void>>;
 }

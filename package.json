@@ -1,6 +1,6 @@
 {
   "name": "@openim/electron-client-sdk",
-  "version": "3.8.3-patch.3",
+  "version": "3.8.3-patch.10",
   "description": "open im sdk for node",
   "source": "src/index.ts",
   "main": "lib/index.js",
@@ -22,12 +22,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-electron.git"
+    "url": "git+https://github.com/OpenIMSDK/openim-sdk-electron.git"
   },
   "license": "MIT",
   "author": {
-    "name": "wood",
-    "email": "wood1024@qq.com",
+    "name": "blooming",
+    "email": "blooming2477@gmail.com",
     "url": "https://github.com/Bloomingg"
   },
   "engines": {
@@ -37,13 +37,13 @@
     "openim"
   ],
   "bugs": {
-    "url": "http://qdtg.com:43000/FeiZhou/openim-sdk-electron/issues"
+    "url": "https://github.com/OpenIMSDK/openim-sdk-electron/issues"
   },
-  "homepage": "http://qdtg.com:43000/FeiZhou/openim-sdk-electron#readme",
+  "homepage": "https://github.com/OpenIMSDK/openim-sdk-electron#readme",
   "devDependencies": {
     "@commitlint/cli": "^16.2.4",
     "@commitlint/config-conventional": "^16.2.4",
-    "@openim/wasm-client-sdk": "^3.8.3-patch.3",
+    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#main",
     "@rollup/plugin-alias": "^5.1.0",
     "@rollup/plugin-terser": "^0.4.4",
     "@types/ffi-napi": "^4.0.10",
@@ -80,7 +80,7 @@
     "uuid": "^9.0.0"
   },
   "peerDependencies": {
-    "@openim/wasm-client-sdk": "^3.8.3-patch.3",
+    "@openim/wasm-client-sdk": "^3.8.3-patch.10",
     "electron": ">=12.0.0"
   }
 }

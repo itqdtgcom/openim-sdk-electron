@@ -48,7 +48,3 @@ export type ErrorLogsParams = {
     msgs: string;
     err: string;
 };
-export type MarkMessagesAsReadByMsgIDParams = {
-    conversationID: string;
-    clientMsgIDList: string[];
-};
