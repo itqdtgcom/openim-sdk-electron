@@ -462,6 +462,18 @@ export function setupMessageModule(openIMSDK: OpenIMSDK) {
           JSON.stringify(params.clientMsgIDList)
         );
       }),
+    markMessagesAsReadByMsgID: (
+      params: SendGroupReadReceiptParams,
+      opid = uuidV4()
+    ) =>
+      new Promise<BaseResponse<void>>((resolve, reject) => {
+        openIMSDK.libOpenIMSDK.mark_messages_as_read_by_msg_id(
+          openIMSDK.baseCallbackWrap<void>(resolve, reject),
+          opid,
+          params.conversationID,
+          JSON.stringify(params.clientMsgIDList)
+        );
+      }),
     getGroupMessageReaderList: (
       params: GetGroupMessageReaderParams,
       opid = uuidV4()
@@ -624,6 +636,10 @@ export interface MessageModuleApi {
     opid?: string
   ) => Promise<BaseResponse<void>>;
   sendGroupMessageReadReceipt: (
+    params: SendGroupReadReceiptParams,
+    opid?: string
+  ) => Promise<BaseResponse<void>>;
+  markMessagesAsReadByMsgID: (
     params: SendGroupReadReceiptParams,
     opid?: string
   ) => Promise<BaseResponse<void>>;

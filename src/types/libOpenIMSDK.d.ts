@@ -164,6 +164,12 @@ declare module 'libOpenIMSDK' {
       conversationID: string,
       clientMsgIDList: string
     ): void;
+    mark_messages_as_read_by_msg_id(
+      cCallback: CB_S_I_S_S,
+      operationID: string,
+      conversationID: string,
+      clientMsgIDList: string
+    ): void;
     get_group_message_reader_list(
       cCallback: CB_S_I_S_S,
       operationID: string,

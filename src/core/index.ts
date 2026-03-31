@@ -947,6 +947,12 @@ class OpenIMSDK
         'void',
         ['baseCallback *', 'str', 'str', 'str']
       );
+      this.libOpenIMSDK.mark_messages_as_read_by_msg_id = this.lib.func(
+        '__stdcall',
+        'mark_messages_as_read_by_msg_id',
+        'void',
+        ['baseCallback *', 'str', 'str', 'str']
+      );
       this.libOpenIMSDK.get_group_message_reader_list = this.lib.func(
         '__stdcall',
         'get_group_message_reader_list',
