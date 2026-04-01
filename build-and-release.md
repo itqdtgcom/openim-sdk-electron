@@ -2,6 +2,8 @@
 
 用于换 agent 会话时，快速复现“从源码重建 JS/TS 产物 + 替换原生 assets -> 同步到公司 release -> 校验导出符号”的步骤。
 
+> **Git 约定**：自 `https://github.com` 拉取的本仓库副本用于**本地定制**；**只需 `git commit` 记录修改，不要向 GitHub `origin` push**。发布与内网同步见下文 **D** 节及 `release/` 子仓库。
+
 > 基线：所有工作以 `v3.8.3-patch.10` 为准；Electron 支持“单条消息已读”必须依赖 `openim-sdk-cpp` 导出符号。
 
 ## A. 依赖指向公司 WASM SDK（必须确保）

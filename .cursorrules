@@ -1,3 +1,9 @@
+# Git 与 GitHub（本机定制流程）
+- `origin` 为 `https://github.com/...` 的克隆**仅作本地定制与修改记录**：变更用 **`git commit` 留档即可**。
+- **不要**向该 GitHub `origin` 执行 **`git push`**（上游为团队参考基线；发布与内网同步走公司仓库与 `release/` 子目录流程，见 `build-and-release.md`）。
+
+---
+
 提交信息、PR 标题/描述、变更日志、代码注释与对外文案中，禁止出现任何 AI 相关痕迹或署名。
 
 禁止示例（包括但不限于）：
