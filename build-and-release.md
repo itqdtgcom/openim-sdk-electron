@@ -13,6 +13,27 @@
 建议指向（基于你们公司 release 的 `main`）：
 `git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#main`
 
+### A.1 刚重编 `openim-sdk-js-wasm` 后：必须单独强制更新 `@openim/wasm-client-sdk`
+
+`package-lock.json` 会把 Git 依赖**解析并锁定到某一 commit**。仅执行 `npm install` 往往**不会**拉取远端 `main` 上的新提交，导致 Electron 构建仍使用**旧的** wasm 包内容。
+
+在**每次**内网 wasm 仓库有新提交（重编 `openIM.wasm`、发布 `lib` 等）之后，在构建本仓库前**务必**执行其一：
+
+```bash
+cd /Users/wood/IdeaProjects/openim-sdk-electron
+
+# 推荐：显式重装该 Git 依赖并刷新 lock 中的 resolved commit
+npm install @openim/wasm-client-sdk@git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#main --save-dev --force
+
+# 等价做法（二选一即可）：删掉已安装副本后再装，仍会按 package.json 解析
+# rm -rf node_modules/@openim/wasm-client-sdk
+# npm install
+```
+
+然后可检查 `package-lock.json` 里 `node_modules/@openim/wasm-client-sdk` 的 `resolved` 是否已指向**最新** commit。
+
+> **不要**为更新这一个包而删掉整个 `package-lock.json`；只更新上述依赖即可，避免其它间接依赖被整体解析到不兼容版本。
+
 ## B. 构建 Electron JS/TS 产物（生成 `lib/`）
 
 在源码目录执行：
@@ -23,6 +44,8 @@ rm -rf node_modules/.cache/rollup-plugin-typescript2
 npm install
 npm run build
 ```
+
+若上一步已做过 **A.1**，这里的 `npm install` 可与 A.1 合并为一次；若未重编 wasm，按原流程即可。
 
 构建产物：
 - `lib/*`

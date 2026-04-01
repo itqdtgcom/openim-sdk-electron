@@ -18,6 +18,7 @@
 4. `openim-sdk-electron`（Electron SDK，FFI 调用 dll/dylib）
    - Electron 端通过 `koffi` 加载 `assets/*/libopenimsdk.*` 并调用其导出符号。
    - 如果资产里的动态库不包含期望符号，调用会直接报错（找不到符号/入口点）。
+   - `devDependencies` / `peerDependencies` 中的 `@openim/wasm-client-sdk` 指向内网 Git（`openim-sdk-js-wasm#main`）。**每当 wasm 仓库重编并推送新提交后**，在构建 Electron 前必须**单独强制更新**该依赖（刷新 `package-lock.json` 中解析到的 commit），否则 TS 构建与类型仍可能绑定旧 wasm 包。详见 `build-and-release.md` 章节 **A.1**。
 
 ## 1. 强制基线（本 Playbook 针对 v3.8.3-patch.10）
 
