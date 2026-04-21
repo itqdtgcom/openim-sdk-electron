@@ -126,3 +126,4 @@ lib/
 
 # internal release repo
 release/
+.cursorrules
