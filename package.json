@@ -1,6 +1,6 @@
 {
   "name": "@openim/electron-client-sdk",
-  "version": "3.8.3-patch.13",
+  "version": "3.8.3-patch.14",
   "description": "open im sdk for node",
   "source": "src/index.ts",
   "main": "lib/index.js",
