@@ -43,7 +43,7 @@
   "devDependencies": {
     "@commitlint/cli": "^16.2.4",
     "@commitlint/config-conventional": "^16.2.4",
-    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#main",
+    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#371e03fa39b57238468b5f1650dd3e5099586f0c",
     "@rollup/plugin-alias": "^5.1.0",
     "@rollup/plugin-terser": "^0.4.4",
     "@types/ffi-napi": "^4.0.10",
@@ -80,7 +80,7 @@
     "uuid": "^9.0.0"
   },
   "peerDependencies": {
-    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#main",
+    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#371e03fa39b57238468b5f1650dd3e5099586f0c",
     "electron": ">=12.0.0"
   }
 }
