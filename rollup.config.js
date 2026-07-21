@@ -19,7 +19,7 @@ export default [
         ],
         plugins: [
             alias(),
-            typescript(),
+            typescript({ include: ['src/**/*.ts'] }),
         ]
     },
     {
@@ -38,7 +38,7 @@ export default [
             },
         ],
         plugins: [
-            typescript(),
+            typescript({ include: ['src/**/*.ts'] }),
         ]
     },
     {
@@ -57,7 +57,7 @@ export default [
             }
         ],
         plugins: [
-            typescript(),
+            typescript({ include: ['src/**/*.ts'] }),
         ]
     }
 ];
