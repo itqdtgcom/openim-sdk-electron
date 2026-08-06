@@ -80,7 +80,7 @@
     "uuid": "^9.0.0"
   },
   "peerDependencies": {
-    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#c132942eb47ca766d7a72b47d186335547fcd9a0",
+    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#4efa1b7ded367e8e8fd87fcd5967f3816ce2a4fd",
     "electron": ">=12.0.0"
   }
 }
