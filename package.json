@@ -43,7 +43,7 @@
   "devDependencies": {
     "@commitlint/cli": "^16.2.4",
     "@commitlint/config-conventional": "^16.2.4",
-    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#main",
+    "@openim/wasm-client-sdk": "git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#4efa1b7ded367e8e8fd87fcd5967f3816ce2a4fd",
     "@rollup/plugin-alias": "^5.1.0",
     "@rollup/plugin-terser": "^0.4.4",
     "@types/ffi-napi": "^4.0.10",
