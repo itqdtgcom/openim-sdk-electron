@@ -9,6 +9,7 @@ import { type GroupModuleApi } from './modules/group';
 import { type ConversationModuleApi } from './modules/conversation';
 import { type MessageModuleApi } from './modules/message';
 import { LoginStatus } from '@openim/wasm-client-sdk';
+import { SelfUserInfo } from '@openim/wasm-client-sdk/lib/types/entity';
 import { SetConversationExParams, SetFriendExParams, UploadFileParams } from '@openim/wasm-client-sdk/lib/types/params';
 import { type SignalingModuleApi } from './modules/signaling';
 declare class OpenIMSDK extends Emitter implements UserModuleApi, FriendModuleApi, GroupModuleApi, ConversationModuleApi, MessageModuleApi, SignalingModuleApi {
@@ -29,10 +30,7 @@ declare class OpenIMSDK extends Emitter implements UserModuleApi, FriendModuleAp
     initSDK: (param: InitConfig, opid?: string) => Promise<boolean>;
     login: (param: LoginParams, opid?: string) => Promise<BaseResponse<unknown>>;
     getLoginStatus: (opid?: string) => Promise<BaseResponse<LoginStatus>>;
-    /** 对齐 WASM/JS getLoginUserID；C ABI 是 get_login_user()，返回当前登录 userID 字符串。 */
-    getLoginUserID: (opid?: string) => Promise<BaseResponse<string>>;
-    /** @deprecated 历史 C++ 命名，等同 getLoginUserID；返回 userID 字符串而非 SelfUserInfo */
-    getLoginUser: (opid?: string) => Promise<BaseResponse<string>>;
+    getLoginUser: (opid?: string) => Promise<BaseResponse<SelfUserInfo>>;
     logout: (opid?: string) => Promise<BaseResponse<unknown>>;
     unInitSDK: (opid?: string) => Promise<BaseResponse<unknown>>;
     setAppBackgroundStatus: (isInBackground: boolean, opid?: string) => Promise<BaseResponse<void>>;
